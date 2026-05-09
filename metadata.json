@@ -1,0 +1,6 @@
+{
+  "name": "VisionPrompt",
+  "description": "AI-powered image-to-prompt generator using Hugging Face BLIP",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
